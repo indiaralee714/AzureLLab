@@ -10,13 +10,13 @@ Hands-on labs from my Azure Fundamentals training. Includes screenshots, steps, 
 
 - <b>Microsoft Azure</b>
 - <b>Microsoft Powershell</b>
-- <b>Virtual Machines</b>
 - <b>Remote Desktop Connection</b>
 - <b>WireShark (Protocol Analyzer)</b>
 
 <h2>Environments Used </h2>
 
 - <b>Windows 10</b> (22H2)
+- <b>Virtual Machines</b>
 
 <h2>Program walk-through: Creating resource groups & storage accounts</h2>
 
