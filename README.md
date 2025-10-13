@@ -1,127 +1,105 @@
-<h1>Azure Fundamentals Lab</h1>
+# Azure Lab
 
-<h2>Description</h2>
-A hands-on lab completed as part of my Azure Fundamentals training.  
-This project demonstrates the deployment and management of core Azure resources — including Resource Groups, Storage Accounts, Virtual Machines (Windows and Linux), and Network Security Groups — while monitoring traffic using Wireshark and PowerShell commands.
-<br />
-
-<h2>Tools & Utilities Used</h2>
-
-- <b>Microsoft Azure Portal</b>  
-- <b>PowerShell</b>  
-- <b>Remote Desktop Connection (RDP)</b>  
-- <b>Wireshark (Protocol Analyzer)</b>
-
-<h2>Environments Used</h2>
-
-- <b>Windows 10 (22H2)</b>  
-- <b>Azure Virtual Machines (Windows Server & Ubuntu Linux)</b>
+## Objective
+Learn core Microsoft Azure fundamentals by creating and managing basic cloud resources.  
+This lab demonstrates how to create **Resource Groups**, **Storage Accounts**, and **Virtual Machines** (Windows and Linux), then observe and analyze network traffic between them using **Wireshark** and **PowerShell**.
 
 ---
 
-<h2>Section 1: Creating Resource Groups & Storage Accounts</h2>
-
-<p align="center">
-<b>Creating a Resource Group</b><br/>
-<img src="https://i.imgur.com/geciewC.png" height="80%" width="80%" alt="Create Resource Group Step 1"/><br/>
-<img src="https://i.imgur.com/EvGU7Cz.png" height="80%" width="80%" alt="Create Resource Group Step 2"/><br/>
-<i>Created a new Azure Resource Group to logically contain all lab resources.</i>
-</p>
-
-<p align="center">
-<b>Creating a Storage Account</b><br/>
-<img src="https://i.imgur.com/3J2oSgy.png" height="80%" width="80%" alt="Storage Account Basics"/><br/>
-<i>Configured a Storage Account with default options (LRS redundancy).</i><br/><br/>
-<img src="https://i.imgur.com/Oo4aNja.png" height="80%" width="80%" alt="Deployment Complete"/><br/>
-<i>Deployment completed successfully in Azure Portal.</i><br/><br/>
-<img src="https://i.imgur.com/ZMVyBQF.png" height="80%" width="80%" alt="Upload to Blob Storage"/><br/>
-<i>Uploaded sample text files to Blob Storage and confirmed content accessibility.</i><br/><br/>
-<img src="https://i.imgur.com/bmw1cbx.png" height="80%" width="80%" alt="Editing Blob Content"/><br/>
-<i>Edited the text file directly in Blob Storage to verify content synchronization.</i><br/><br/>
-<img src="https://i.imgur.com/ZhgAL37.png" height="80%" width="80%" alt="Storage Account Overview"/><br/>
-<i>Overview of the Storage Account and its associated containers.</i>
-</p>
+## Environment / Prerequisites
+- Microsoft Azure subscription  
+- Windows 10 host PC with RDP access  
+- Private virtual network for both VMs  
+- PowerShell and Wireshark installed on the Windows VM  
 
 ---
 
-<h2>Section 2: Creating Virtual Machines & Examining ICMP Traffic</h2>
-
-<p align="center">
-<b>Deploying Windows and Ubuntu VMs</b><br/>
-<img src="https://i.imgur.com/kXfVOKZ.png" height="80%" width="80%" alt="Windows VM Creation"/><br/>
-<img src="https://i.imgur.com/a4hQJ7X.png" height="80%" width="80%" alt="Ubuntu VM Creation"/><br/>
-<i>Created both Windows and Ubuntu (Linux) Virtual Machines within the same virtual network.</i><br/><br/>
-<img src="https://i.imgur.com/d7PqW7i.png" height="80%" width="80%" alt="Network View"/><br/>
-<i>Verified both VMs were deployed on the same network for communication testing.</i><br/><br/>
-<img src="https://i.imgur.com/S4zc5NL.png" height="80%" width="80%" alt="RDP Connection"/><br/>
-<img src="https://i.imgur.com/nl7OxMS.jpeg" height="80%" width="80%" alt="Successful RDP Login"/><br/>
-<i>Successfully connected to the Windows VM using Remote Desktop.</i><br/><br/>
-<img src="https://i.imgur.com/XkzqHaV.png" height="80%" width="80%" alt="Wireshark Installation"/><br/>
-<i>Installed Wireshark within the Windows VM to capture and analyze network packets.</i><br/><br/>
-<img src="https://i.imgur.com/NlHMqQD.png" height="80%" width="80%" alt="Packet Capture"/><br/>
-<i>Live packet capture displaying network communication between virtual machines.</i><br/><br/>
-<img src="https://i.imgur.com/x02Y5mH.png" height="80%" width="80%" alt="ICMP Filter"/><br/>
-<i>Filtered ICMP traffic showing no active requests before initiating a ping test.</i><br/><br/>
-<img src="https://i.imgur.com/G6KYBHx.png" height="80%" width="80%" alt="Ping Command"/><br/>
-<img src="https://i.imgur.com/CXxVrny.png" height="80%" width="80%" alt="Ping Results"/><br/>
-<i>Executed a PowerShell ping from the Windows VM to the Ubuntu VM, confirming successful ICMP communication.</i>
-</p>
+## Tools Used
+- **Microsoft Azure Portal** – Resource creation and management  
+- **Microsoft PowerShell** – Command-line connectivity testing  
+- **Remote Desktop Connection (RDP)** – VM remote access  
+- **Wireshark** – Network traffic capture and protocol analysis  
 
 ---
 
-<h2>Section 3: Configuring a Firewall via Network Security Group (NSG)</h2>
-
-<p align="center">
-<img src="https://i.imgur.com/7B20qxD.png" height="80%" width="80%" alt="Continuous Ping"/><br/>
-<i>Continuous ping initiated from the Windows VM to the Ubuntu VM.</i><br/><br/>
-<img src="https://i.imgur.com/O9KLVSm.png" height="80%" width="80%" alt="Disable Inbound Traffic"/><br/>
-<img src="https://i.imgur.com/D5FhsuO.png" height="80%" width="80%" alt="NSG Rule Update"/><br/>
-<i>Modified NSG rules to block inbound ICMP traffic from Windows VM to Ubuntu VM.</i><br/><br/>
-<img src="https://i.imgur.com/8XYhUqO.png" height="80%" width="80%" alt="Ping Timeout"/><br/>
-<i>Ping requests timed out, confirming that the firewall rule was successfully applied.</i>
-</p>
+## Environments Used
+- **Windows 10** (22H2)  
+- **Azure Virtual Machines** (Windows Server & Ubuntu Linux)  
 
 ---
 
-<h2>Section 4: Observing Common Network Traffic Protocols</h2>
+## Demo: Step-by-Step Walkthrough
 
-<p align="center">
-<b>SSH (TCP 22)</b><br/>
-<img src="https://i.imgur.com/OVQ4men.png" height="80%" width="80%" alt="SSH Filter"/><br/>
-<i>Filtered SSH traffic — no packets displayed prior to connection.</i><br/><br/>
-<img src="https://i.imgur.com/m9E4HZO.png" height="80%" width="80%" alt="SSH Connection"/><br/>
-<img src="https://i.imgur.com/BBX9lKa.png" height="80%" width="80%" alt="SSH Captured Packets"/><br/>
-<i>Established SSH connection to Ubuntu VM via PowerShell and observed corresponding TCP 22 packets in Wireshark.</i><br/><br/>
+### Step 1 — Create Resource Group and Storage Account
+1. In the **Azure Portal**, navigate to **Resource Groups → Create**.  
+   - Resource Group name: `azure-lab-rg`  
+   - Region: your preferred Azure region  
+   - Click **Review + Create**, then **Create**.  
+   ![Create Resource Group 1](https://i.imgur.com/geciewC.png)
 
-<b>DHCP (UDP 67 & 68)</b><br/>
-<img src="https://i.imgur.com/jl1fmOY.png" height="80%" width="80%" alt="DHCP Filter"/><br/>
-<i>No DHCP traffic initially observed.</i><br/><br/>
-<img src="https://i.imgur.com/3sNFqLe.png" height="80%" width="80%" alt="DHCP Renew"/><br/>
-<i>Executed PowerShell script to renew DHCP lease; confirmed new DHCP activity in Wireshark.</i><br/><br/>
+2. Once the resource group is ready, go to **Storage accounts → Create**.  
+   - Resource Group: `azure-lab-rg`  
+   - Storage Account name: unique (e.g. `azlabstorage01`)  
+   - Region: same as the resource group  
+   - Leave default performance, redundancy, and networking settings  
+   - Click **Review + Create → Create**.  
+   ![Create Resource Group 2](https://i.imgur.com/EvGU7Cz.png)
 
-<b>DNS (TCP/UDP 53)</b><br/>
-<img src="https://i.imgur.com/WC7fC69.png" height="80%" width="80%" alt="DNS Query"/><br/>
-<i>Used PowerShell to perform a DNS query for Instagram.com, observing resolution packets via Wireshark.</i><br/><br/>
+3. Verify the deployment succeeded.  
+   ![Deployment Completed](https://i.imgur.com/Oo4aNja.png)
 
-<b>RDP (TCP 3389)</b><br/>
-<img src="https://i.imgur.com/CLVrXgG.png" height="80%" width="80%" alt="RDP Traffic"/><br/>
-<i>Filtered for RDP traffic and confirmed active encrypted communication between local machine and Windows VM.</i>
-</p>
-
----
-
-<h2>Key Takeaways</h2>
-
-- Gained practical experience deploying and managing core Azure resources.  
-- Learned to monitor and analyze network traffic between VMs using Wireshark.  
-- Understood how NSGs and firewall rules affect inbound and outbound traffic.  
-- Observed common network protocols (ICMP, SSH, DHCP, DNS, RDP) within a cloud environment.  
-- Strengthened PowerShell and Azure Portal navigation skills.
+4. Test the storage account by uploading a small text file:
+   - Go to **Containers → + Container → Upload**.  
+   - Upload a `.txt` file, then edit it directly in the Azure portal.  
+   - Verify the edited text reflects when reopened.  
+   ![Upload File](https://i.imgur.com/ZMVyBQF.png)  
+   ![Edit File](https://i.imgur.com/bmw1cbx.png)  
+   ![Storage Overview](https://i.imgur.com/ZhgAL37.png)
 
 ---
 
-<h2>Next Steps</h2>
+### Step 2 — Create Windows and Linux Virtual Machines
+1. In Azure Portal → **Virtual Machines → Create VM**.  
+   - Name: `WinVM`  
+   - Image: **Windows 10 Pro**  
+   - Resource Group: `azure-lab-rg`  
+   - Size: `Standard_B1s` (or similar small instance)  
+   - Authentication: username/password  
+   - Networking: create or select an existing virtual network  
+   ![Create Windows VM](https://i.imgur.com/kXfVOKZ.png)
 
-- Practice automating deployments with Azure CLI or ARM templates.  
-- Explore Azure Role-Based Access Control (RBAC).  
-- Build a multi-tier lab environment integrating Active Directory and Azure Networking.
+2. Create a second VM for Linux:
+   - Name: `UbuntuVM`  
+   - Image: **Ubuntu Server 20.04 LTS**  
+   - Use the same virtual network/subnet as `WinVM`.  
+   ![Create Ubuntu VM](https://i.imgur.com/a4hQJ7X.png)
+
+3. Confirm successful deployment for both VMs.  
+   ![Ubuntu Deployment](https://i.imgur.com/odyL73Y.png)
+
+4. Check both machines appear in the same network in the **Azure Virtual Network Overview**.  
+   ![Same Network](https://i.imgur.com/d7PqW7i.png)
+
+---
+
+### Step 3 — Connect to the Windows VM and Install Wireshark
+1. From the Azure Portal, copy the **Public IP** of `WinVM`.  
+2. Open **Remote Desktop Connection** on your local PC → connect with the VM’s IP and credentials.  
+   ![RDP Connection](https://i.imgur.com/S4zc5NL.png)  
+   ![RDP Success](https://i.imgur.com/nl7OxMS.jpeg)
+
+3. Inside the Windows VM, install **Wireshark** to monitor live network traffic.  
+   ![Wireshark Install](https://i.imgur.com/XkzqHaV.png)
+
+4. Begin capturing packets and observe the live data moving across the network.  
+   ![Wireshark Capture](https://i.imgur.com/NlHMqQD.png)
+
+---
+
+### Step 4 — Test ICMP (Ping) Traffic
+1. In Wireshark, apply the filter `icmp` to capture only ICMP traffic.  
+   ![ICMP Filter](https://i.imgur.com/x02Y5mH.png)
+
+2. Open **PowerShell** on the Windows VM → run:  
+   ```powershell
+   ping <UbuntuVM private IP>
