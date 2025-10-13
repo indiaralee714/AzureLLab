@@ -1,22 +1,32 @@
-
-
----
-
 # Virtual Machines Setup & Network Traffic Analysis
 
 This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** virtual machines, along with ICMP, SSH, DHCP, DNS, and RDP traffic monitoring using Wireshark and PowerShell.
 
 ---
 
+## Table of Contents
+
+1. [Windows VM Setup](#windows-vm-setup)
+2. [Ubuntu VM Setup](#ubuntu-vm-setup)
+3. [Network Connectivity Verification](#network-connectivity-verification)
+4. [Traffic Monitoring](#traffic-monitoring)
+5. [Configuring Firewall in Network Security Group](#configuring-firewall-in-network-security-group)
+6. [SSH Traffic Monitoring (TCP 22)](#ssh-traffic-monitoring-tcp-22)
+7. [DHCP Traffic Monitoring (UDP 67 & 68)](#dhcp-traffic-monitoring-udp-67--68)
+8. [DNS Traffic Monitoring (TCP & UDP 53)](#dns-traffic-monitoring-tcp--udp-53)
+9. [RDP Traffic Monitoring (TCP 3389)](#rdp-traffic-monitoring-tcp-3389)
+
+---
+
 <details>
-<summary><strong>Windows VM Setup</strong></summary>
+<summary id="windows-vm-setup"><strong>Windows VM Setup</strong></summary>
 
 <img src="https://i.imgur.com/kXfVOKZ.png" alt="Windows VM Setup" style="max-width:100%; height:auto; display:block; margin:auto;" />
 
 </details>
 
 <details>
-<summary><strong>Ubuntu VM Setup</strong></summary>
+<summary id="ubuntu-vm-setup"><strong>Ubuntu VM Setup</strong></summary>
 
 ### Creating the VM
 <img src="https://i.imgur.com/a4hQJ7X.png" alt="Creating Ubuntu VM" style="max-width:100%; height:auto; display:block; margin:auto;" />
@@ -27,7 +37,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>Network Connectivity Verification</strong></summary>
+<summary id="network-connectivity-verification"><strong>Network Connectivity Verification</strong></summary>
 
 ### Confirming Both VMs are on the Same Network
 <img src="https://i.imgur.com/d7PqW7i.png" alt="VMs on Same Network" style="max-width:100%; height:auto; display:block; margin:auto;" />
@@ -41,7 +51,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>Traffic Monitoring</strong></summary>
+<summary id="traffic-monitoring"><strong>Traffic Monitoring</strong></summary>
 
 ### Installing Wireshark on Windows VM
 <img src="https://i.imgur.com/XkzqHaV.png" alt="Installing Wireshark" style="max-width:100%; height:auto; display:block; margin:auto;" />
@@ -62,7 +72,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>Configuring Firewall in Network Security Group</strong></summary>
+<summary id="configuring-firewall-in-network-security-group"><strong>Configuring Firewall in Network Security Group</strong></summary>
 
 ### Initiating Continuous Ping from Windows VM
 <img src="https://i.imgur.com/7B20qxD.png" alt="Continuous Ping" style="max-width:100%; height:auto; display:block; margin:auto;" />
@@ -76,7 +86,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>SSH Traffic Monitoring (TCP 22)</strong></summary>
+<summary id="ssh-traffic-monitoring-tcp-22"><strong>SSH Traffic Monitoring (TCP 22)</strong></summary>
 
 ### Filtering for SSH Traffic (Before Connection)
 *No SSH traffic captured.*
@@ -91,7 +101,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>DHCP Traffic Monitoring (UDP 67 & 68)</strong></summary>
+<summary id="dhcp-traffic-monitoring-udp-67--68"><strong>DHCP Traffic Monitoring (UDP 67 & 68)</strong></summary>
 
 ### Filtering for DHCP Traffic
 *No DHCP traffic captured initially.*
@@ -103,7 +113,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>DNS Traffic Monitoring (TCP & UDP 53)</strong></summary>
+<summary id="dns-traffic-monitoring-tcp--udp-53"><strong>DNS Traffic Monitoring (TCP & UDP 53)</strong></summary>
 
 ### Capturing DNS Queries
 *Example: Resolving `Instagram.com`*
@@ -112,7 +122,7 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 </details>
 
 <details>
-<summary><strong>RDP Traffic Monitoring (TCP 3389)</strong></summary>
+<summary id="rdp-traffic-monitoring-tcp-3389"><strong>RDP Traffic Monitoring (TCP 3389)</strong></summary>
 
 ### Filtering RDP Traffic via Wireshark
 <img src="https://i.imgur.com/CLVrXgG.png" alt="RDP Traffic" style="max-width:100%; height:auto; display:block; margin:auto;" />
