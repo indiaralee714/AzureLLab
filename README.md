@@ -1,6 +1,6 @@
-# Virtual Machines Setup & Network Traffic Analysis
+# Azure Virtual Machines Lab & Network Traffic Analysis
 
-This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** virtual machines, along with ICMP, SSH, DHCP, DNS, and RDP traffic monitoring using Wireshark and PowerShell.
+This repository contains a **personal lab I completed using Microsoft Azure**. The lab demonstrates the creation of **Windows** and **Ubuntu (Linux)** virtual machines, along with ICMP, SSH, DHCP, DNS, and RDP traffic monitoring using **Wireshark** and **PowerShell**.
 
 ---
 
@@ -15,6 +15,10 @@ This repository demonstrates the creation of **Windows** and **Ubuntu (Linux)** 
 7. [DHCP Traffic Monitoring (UDP 67 & 68)](#dhcp-traffic-monitoring-udp-67--68)
 8. [DNS Traffic Monitoring (TCP & UDP 53)](#dns-traffic-monitoring-tcp--udp-53)
 9. [RDP Traffic Monitoring (TCP 3389)](#rdp-traffic-monitoring-tcp-3389)
+
+---
+
+> **Note:** This lab was conducted entirely in **Microsoft Azure**, and all virtual machines and network configurations were created within an Azure environment.
 
 ---
 
